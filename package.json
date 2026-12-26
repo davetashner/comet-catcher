@@ -1,18 +1,18 @@
 {
-  "name": "comet-catcher",
-  "version": "0.1.0",
-  "private": true,
-  "type": "module",
-  "description": "Mobile-first arcade game starring K.C. Comet, the Kersey Creek Elementary mascot.",
-  "scripts": {
-    "dev": "vite --host",
-    "build": "vite build",
-    "preview": "vite preview --host"
-  },
   "dependencies": {
     "phaser": "^3.87.0"
   },
+  "description": "Mobile-first arcade game starring K.C. Comet, the Kersey Creek Elementary mascot.",
   "devDependencies": {
-    "vite": "^5.4.0"
-  }
+    "vite": "^8.3.7"
+  },
+  "name": "comet-catcher",
+  "private": true,
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite --host",
+    "preview": "vite preview --host"
+  },
+  "type": "module",
+  "version": "0.1.0"
 }
